@@ -1,0 +1,1 @@
+Found as an answer on [this](https://superuser.com/questions/13518/change-the-default-sorting-order-in-thunderbird/13551) post: [source](https://superuser.com/a/13551)
