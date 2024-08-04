@@ -47,5 +47,3 @@ And for **y** choose one of the following [(documentation)](https://developer.mo
 mailnews.default_sort_order:    2
 mailnews.default_sort_type:     18
 ```
-
-[source](https://superuser.com/a/13551)
