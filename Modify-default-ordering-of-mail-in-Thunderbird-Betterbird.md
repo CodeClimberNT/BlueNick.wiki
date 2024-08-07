@@ -1,4 +1,3 @@
-# Thunderbird/Betterbird default ordering date descending
 
 In the settings, search for `Config Editor...`<br>
 
