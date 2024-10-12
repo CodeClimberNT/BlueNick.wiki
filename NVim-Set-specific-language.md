@@ -1,11 +1,11 @@
-Go into the configuration folder
+Inside your neovim configuration folder:
 
-### Windows 
+**Windows**
 ```
 %USERPROFILE%\AppData\Local\nvim
 ```
-### Linux 
 
+**Linux**
 ```
 ~/.config/nvim
 ```
