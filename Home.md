@@ -5,3 +5,4 @@ Here a list of guide you can follow:
 * [[Windows 11 "some of these settings are managed by your organization"|Windows 11 "some of these settings are managed by your organization"]]
 * [[Set Specific Python Version when multiple are installed|Set Specific Python Version when multiple are installed]]
 * [[NVim Set specific language|NVim Set specific language]]
+* [[Update Docker Compose Container to new Image Version|Update Docker Compose Container to new Image Version]]
