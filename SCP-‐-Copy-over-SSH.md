@@ -1,5 +1,3 @@
-# How To copy over ssh
-
 Considering two system: `System A` and `System B`. You are logged inside one of them.
 Consider this rule for copying file(s) between ssh
 
